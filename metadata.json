@@ -1,0 +1,6 @@
+{
+  "name": "HIGHWAY BIKE RUSH 3D",
+  "description": "High-speed 3D endless highway motorcycle racing game with realistic superbikes, dynamic traffic, nitro boost, day/night environments, garage upgrades, and procedural engine audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

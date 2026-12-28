@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">আমাদের রাস্তা</string>
+    <string name="title_activity_main">আমাদের রাস্তা</string>
+    <string name="package_name">com.amader.rasta</string>
+    <string name="custom_url_scheme">com.amader.rasta</string>
+</resources>
